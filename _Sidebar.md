@@ -4,3 +4,4 @@
 - [定时任务](https://github.com/vcheckzen/FamilyCloudSpeederInShell/wiki/%E5%AE%9A%E6%97%B6%E4%BB%BB%E5%8A%A1)
 - [领取空间](https://github.com/vcheckzen/FamilyCloudSpeederInShell/wiki/%E9%A2%86%E5%8F%96%E7%A9%BA%E9%97%B4)
 - [讨论交流](https://github.com/vcheckzen/FamilyCloudSpeederInShell/wiki/%E8%AE%A8%E8%AE%BA%E4%BA%A4%E6%B5%81)
+- [特殊问题](https://github.com/vcheckzen/FamilyCloudSpeederInShell/wiki/%E7%89%B9%E6%AE%8A%E9%97%AE%E9%A2%98)

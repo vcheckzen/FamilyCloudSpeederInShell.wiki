@@ -1,0 +1,1 @@
+如果该项目对你有帮助，请点击右上角 ![Star](https://img.shields.io/github/stars/vcheckzen/FamilyCloudSpeederInShell?style=social&label=Star&maxAge=2592000)

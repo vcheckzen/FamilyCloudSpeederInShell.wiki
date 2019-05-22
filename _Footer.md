@@ -1,1 +1,3 @@
-如果该项目对你有帮助，请点击右上角 ![Star](https://img.shields.io/github/stars/vcheckzen/FamilyCloudSpeederInShell?style=social&label=Star&maxAge=2592000)
+如果该项目对你有帮助，不妨 [![GitHub stars](https://img.shields.io/github/stars/vcheckzen/FamilyCloudSpeederInShell.svg?style=flat-square)](https://github.com/WangNingkai/OLAINDEX/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/vcheckzen/FamilyCloudSpeederInShell.svg?style=flat-square)](https://github.com/WangNingkai/OLAINDEX/network)
+[![GitHub license](https://img.shields.io/github/license/vcheckzen/FamilyCloudSpeederInShell.svg?style=flat-square)](https://github.com/WangNingkai/OLAINDEX/blob/master/LICENSE)
